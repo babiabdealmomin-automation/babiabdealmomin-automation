@@ -1,50 +1,77 @@
-<!-- Self-Hosted Animated Dark Grid Hero Card (Links to Official Website) -->
-<p align="center">
-  <a href="https://pixel-perfect-replay-39230.lovable.app/" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/hero-card.svg" width="100%" alt="BABI.AI Hero Card" />
-  </a>
-</p>
+<svg width="860" height="295" viewBox="0 0 860 295" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="stackGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E242C" stroke-width="0.75"/>
+    </pattern>
+    <style>
+      .hdr { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #64748B; letter-spacing: 1.5px; }
+      .cat { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #F97316; letter-spacing: 1.1px; }
+      .skill-title { font: 700 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #F8FAFC; }
+      .skill-sub { font: 400 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #94A3B8; }
+      .pill-txt { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #E2E8F0; }
+      .pill-bg { fill: #161B22; stroke: #2D333B; stroke-width: 1; }
+      @keyframes liveDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .dot-live { fill: #F97316; animation: liveDot 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
 
-<p align="center">
-  <a href="https://pixel-perfect-replay-39230.lovable.app/"><strong>🌐 Official Website</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://invoice-anomaly-app-c99gv24hve7tmgauozbapp3.streamlit.app/"><strong>🚀 Live Demo (v0.1 BETA)</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/babiabdealmomin-automation/invoice-anomaly-hub"><strong>📦 Flagship Repository</strong></a>
-</p>
+  <!-- Outer Card Container -->
+  <rect x="1" y="1" width="858" height="293" rx="16" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <rect x="2" y="2" width="856" height="291" rx="15" fill="url(#stackGrid)"/>
 
-<br/>
+  <!-- Header -->
+  <circle cx="38" cy="30" r="3.5" class="dot-live"/>
+  <text x="50" y="34" class="hdr">CORE ENGINEERING STACK &amp; ARCHITECTURAL METHODS</text>
+  <text x="720" y="34" class="hdr">BABI.AI STACK</text>
 
-<!-- Section 01: Featured Systems -->
-<p><code>01</code> &nbsp;<strong>Building now &amp; Flagship Systems</strong></p>
+  <line x1="34" y1="48" x2="826" y2="48" stroke="#21262D" stroke-width="1"/>
 
-| System | Core Capabilities &amp; Architecture | Live Access |
-| :--- | :--- | :--- |
-| **[Invoice Spend &amp; Anomaly Intelligence Hub](https://github.com/babiabdealmomin-automation/invoice-anomaly-hub)** | End-to-end financial audit &amp; fraud detection platform: native multilingual extraction (`PDF` / `CSV` / `XLSX` in **AR / FR / EN** via **Gemini File API**), 15+ deterministic accounting rules, `2-Way PO Matching`, `Vendor Behavioral Profiling`, and `Star Schema` BI exports. | **[Launch App ↗](https://invoice-anomaly-app-c99gv24hve7tmgauozbapp3.streamlit.app/)** |
-| **BABI.AI Zero-Trust Data Vault** | Multi-tenant session and named-workspace isolation engine using per-workspace `SQLite WAL` databases, `PBKDF2-HMAC-SHA256` key derivation, and `Fernet (AES-128-CBC + HMAC)` encryption at rest for sensitive audit records and attachments. | **[Architecture ↗](https://github.com/babiabdealmomin-automation/invoice-anomaly-hub/tree/main/app/security)** |
+  <!-- Column 1: Languages & Core Frameworks -->
+  <g transform="translate(34, 66)">
+    <rect x="0" y="0" width="252" height="102" rx="10" fill="#11161D" stroke="#21262D" stroke-width="1"/>
+    <text x="16" y="24" class="cat">01 / CORE &amp; FRAMEWORKS</text>
+    <text x="16" y="48" class="skill-title">Python 3.14 • SQL • Pandas</text>
+    <text x="16" y="68" class="skill-sub">Streamlit • SQLAlchemy • Pydantic v2</text>
+    <text x="16" y="88" class="skill-sub">OpenPyXL • Pytest Automated QA</text>
+  </g>
 
-<br/>
+  <!-- Column 2: AI & Document Intelligence -->
+  <g transform="translate(304, 66)">
+    <rect x="0" y="0" width="252" height="102" rx="10" fill="#11161D" stroke="#21262D" stroke-width="1"/>
+    <text x="16" y="24" class="cat">02 / DOCUMENT AI &amp; LLMS</text>
+    <text x="16" y="48" class="skill-title">Google Gemini File API</text>
+    <text x="16" y="68" class="skill-sub">Native Multimodal PDF Extraction</text>
+    <text x="16" y="88" class="skill-sub">Structured JSON • AR / FR / EN OCR</text>
+  </g>
 
-<!-- Section 02: Core Stack & Engineering Methods Card -->
-<p><code>02</code> &nbsp;<strong>Core Stack &amp; Engineering Methods</strong></p>
+  <!-- Column 3: Data Warehousing & BI -->
+  <g transform="translate(574, 66)">
+    <rect x="0" y="0" width="252" height="102" rx="10" fill="#11161D" stroke="#21262D" stroke-width="1"/>
+    <text x="16" y="24" class="cat">03 / DATA ARCHITECTURE</text>
+    <text x="16" y="48" class="skill-title">Star Schema Warehousing</text>
+    <text x="16" y="68" class="skill-sub">SQLite WAL • Atomic Upserts</text>
+    <text x="16" y="88" class="skill-sub">SHA-256 Deduplication • ETL</text>
+  </g>
 
-<p align="center">
-  <img src="./assets/activity-card.svg" width="100%" alt="BABI.AI Core Engineering Stack and Methods" />
-</p>
+  <!-- Bottom Row: Architectural & Financial Engineering Methods -->
+  <g transform="translate(34, 184)">
+    <rect x="0" y="0" width="792" height="88" rx="10" fill="#11161D" stroke="#21262D" stroke-width="1"/>
+    <text x="16" y="24" class="cat">04 / ENGINEERING &amp; SECURITY METHODS</text>
 
-<br/>
+    <!-- Row of clean technical method pills -->
+    <rect x="16" y="38" width="184" height="32" rx="7" class="pill-bg"/>
+    <text x="30" y="58" class="pill-txt">Deterministic Rule Audit</text>
 
-<!-- Section 03: Engineering Philosophy & Technical Pillars -->
-<p><code>03</code> &nbsp;<strong>Engineering Philosophy &amp; Technical Pillars</strong></p>
+    <rect x="210" y="38" width="166" height="32" rx="7" class="pill-bg"/>
+    <text x="224" y="58" class="pill-txt">2-Way PO Matching</text>
 
-- **AI Extracts, Deterministic Code Verifies:** Generative AI (`Google Gemini File API`) parses unstructured multilingual documents (`AR / FR / EN`), while pure, testable Python enforces line-item math, VAT reconciliation, PO tolerances, and fraud heuristics.
-- **Zero-Trust Multi-Tenancy:** Every user session or named workspace operates on an isolated database (`SQLite WAL`) with cryptographic deduplication (`SHA-256`), tiered SaaS entitlements (`Starter / Pro / Enterprise`), and encrypted storage at rest.
-- **Analytics-First Data Modeling:** Clean dimensional modeling (`DimVendor`, `DimDate`, `FactInvoices`, `FactInvoiceLines`) powering longitudinal vendor risk profiling and executive `.xlsx` / `.csv` / `.json` audit packs.
+    <rect x="386" y="38" width="194" height="32" rx="7" class="pill-bg"/>
+    <text x="400" y="58" class="pill-txt">Fernet AES-HMAC Vault</text>
 
-<br/>
-
-<!-- Section 04: Focus Areas & Collaboration -->
-<p><code>04</code> &nbsp;<strong>Focus Areas &amp; Collaboration</strong></p>
-
-- **Available for:** AI Financial Automation, Document Intelligence Pipelines (`AR / FR / EN`), Data Warehousing (`Star Schema` / `ETL`), and Zero-Trust Python/Streamlit SaaS Builds.
-- **Location:** Algeria 🇩🇿 — Building production-grade AI &amp; data systems for MENA and global teams.
+    <rect x="590" y="38" width="186" height="32" rx="7" class="pill-bg"/>
+    <text x="604" y="58" class="pill-txt">Multi-Tenant Isolation</text>
+  </g>
+</svg>
