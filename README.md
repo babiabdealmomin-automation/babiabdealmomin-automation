@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Animated Hero Banner (Clean URL-Encoded Params) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=180&section=header&text=BABI.AI&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Zero-Trust%20AI%20Automation%20%26%20Data%20Architecture&descAlignY=64&descSize=16" width="100%" alt="BABI.AI Banner" />
+<!-- Reliable Animated SVG Hero Header (Supported by GitHub Camo Proxy) -->
+<img src="https://svg-banners.vercel.app/api?type=origin&text1=BABI.AI%20%E2%9A%A1&text2=Zero-Trust%20AI%20Automation%20%26%20Data%20Architecture&width=850&height=210" width="100%" alt="BABI.AI Hero Banner" />
+
+<br/>
 
 <!-- Mobile-Safe Dynamic Typing Animation (English Only) -->
 <a href="https://github.com/babiabdealmomin-automation">
@@ -84,8 +86,4 @@ Building **Zero-Trust AI Systems** from Algeria 🇩🇿 — combining native do
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=babiabdealmomin-automation&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" width="95%" alt="Activity Graph" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0F172A&height=100&section=footer" width="100%" alt="Footer Wave" />
 </div>
